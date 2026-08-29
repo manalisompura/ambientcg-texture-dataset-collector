@@ -35,17 +35,8 @@ The Python script:
 The basic workflow of the project is:
 
 ```text
-AmbientCG API
-      ↓
-Fetch Material Assets
-      ↓
-Read Download Information
-      ↓
-Find 2K-JPG Files
-      ↓
-Download Textures
-      ↓
-Save Textures Locally
+AmbientCG API -> Fetch Material Assets -> Read Download Information -> Find 2K-JPG Files -> Download Textures -> Save Textures Locally
+
 ```
 
 ## How to Run
